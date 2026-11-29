@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Infrastructure layer: implements the Application layer's ports with real
+    technology (EF Core now; Azure SDKs, source adapters and email later).
+    Nothing in Domain or Application references this project; the Api wires it in.
+  -->
+  <ItemGroup>
+    <ProjectReference Include="..\WalkIn.Application\WalkIn.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+  </ItemGroup>
+</Project>

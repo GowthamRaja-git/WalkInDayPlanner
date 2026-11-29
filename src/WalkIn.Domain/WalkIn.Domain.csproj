@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    The Domain layer is the centre of Clean Architecture. It must not reference
+    any package or other project: no EF Core, no ASP.NET, no Azure SDK.
+    tests/WalkIn.ArchitectureTests enforces this.
+  -->
+</Project>

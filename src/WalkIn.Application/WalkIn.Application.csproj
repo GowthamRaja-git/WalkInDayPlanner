@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Application layer: use cases (queries/commands), the ports (interfaces) they
+    need, and DTOs. It depends on Domain and on small Microsoft.Extensions
+    abstraction packages only; it never references EF Core or ASP.NET.
+  -->
+  <ItemGroup>
+    <ProjectReference Include="..\WalkIn.Domain\WalkIn.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="WalkIn.Application.Tests" />
+  </ItemGroup>
+</Project>

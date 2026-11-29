@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\WalkIn.Domain\WalkIn.Domain.csproj" />
+  </ItemGroup>
+</Project>

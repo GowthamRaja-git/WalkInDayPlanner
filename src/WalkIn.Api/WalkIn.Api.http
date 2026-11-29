@@ -1,0 +1,10 @@
+@Api = http://localhost:5080
+
+### Today's walk-ins for the default searches (.NET Developer, Azure .NET Developer)
+GET {{Api}}/api/walkins
+
+### A specific day with your own searches (repeat q for more than one)
+GET {{Api}}/api/walkins?date=2026-12-05&q=Blazor&q=Azure .NET Developer
+
+### OpenAPI document
+GET {{Api}}/openapi/v1.json

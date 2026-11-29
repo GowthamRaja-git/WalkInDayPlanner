@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WalkIn.Api/WalkIn.Api.csproj" />
+    <Project Path="src/WalkIn.Application/WalkIn.Application.csproj" />
+    <Project Path="src/WalkIn.Domain/WalkIn.Domain.csproj" />
+    <Project Path="src/WalkIn.Infrastructure/WalkIn.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WalkIn.Api.IntegrationTests/WalkIn.Api.IntegrationTests.csproj" />
+    <Project Path="tests/WalkIn.Application.Tests/WalkIn.Application.Tests.csproj" />
+    <Project Path="tests/WalkIn.ArchitectureTests/WalkIn.ArchitectureTests.csproj" />
+    <Project Path="tests/WalkIn.Domain.Tests/WalkIn.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
